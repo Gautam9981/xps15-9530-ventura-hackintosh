@@ -15,7 +15,7 @@ That may simply be the last line that made it to the screen, rather than the cau
 - Dell XPS 15 9530 (2023), BIOS 1.31
 - Intel Core i7-13700H: 6 P-cores, 8 E-cores, 20 logical threads, Hyper-Threading enabled
 - Intel Iris Xe iGPU at PCI 00:02.0 (8086:A7A0)
-- NVIDIA RTX 4050 Max-Q at PCI 01:00.0 (10DE:28A1), ACPI path `\\_SB.PC00.PEG1.PEGP`
+- NVIDIA RTX 4050 Max-Q at PCI 01:00.0 (10DE:28A1), ACPI path `\_SB.PC00.PEG1.PEGP`
 - Intel AX211; 1920×1200 built-in display
 - OpenCore 1.0.8, booting from USB
 
@@ -72,7 +72,7 @@ I also looked into AWAC/RTC and consider that a low priority: the legacy RTC is 
 
 ## ACPI and NVIDIA notes
 
-The NVIDIA device is `\\_SB.PC00.PEG1.PEGP`, device ID `0x28A1`. Dell’s native ACPI includes `CKNG()`, `_PS0`, `_PS3`, `PGOF`, and a vendor `_DSM`; `CKNG()` identifies this GPU generation as 0x15. My custom SSDT follows Dell’s native power-management path and compiles and loads, but I haven’t confirmed its runtime effect.
+The NVIDIA device is `\_SB.PC00.PEG1.PEGP`, device ID `0x28A1`. Dell’s native ACPI includes `CKNG()`, `_PS0`, `_PS3`, `PGOF`, and a vendor `_DSM`; `CKNG()` identifies this GPU generation as 0x15. My custom SSDT follows Dell’s native power-management path and compiles and loads, but I haven’t confirmed its runtime effect.
 
 ## A reference I’ve been comparing against
 

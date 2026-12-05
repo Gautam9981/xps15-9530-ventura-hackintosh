@@ -98,4 +98,3 @@ Each test below left the freeze unchanged:
 
 - Please help identify the most likely subsystem and recommend **one next experiment**.
 - Keep evidence and hypotheses distinct; explain the exact change, what it tests, and how to interpret either result.
-- Please don’t repeat the tests above or recommend blindly disabling PCIe devices, removing NVMeFix, downgrading the BIOS, or using the nullmoth NVIDIA driver.
